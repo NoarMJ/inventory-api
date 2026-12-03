@@ -3,3 +3,7 @@
 !.env.example
 
 *.log
+
+# Node / frontend
+node_modules/
+dist/
